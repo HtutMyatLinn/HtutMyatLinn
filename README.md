@@ -2,12 +2,12 @@
 
 Welcome to my GitHub Profile!
 
-## 🚀 About Me
+## About Me
 I’m passionate about software development, open source, and sharing knowledge.
 
 ## 🛠️ Skills
-- Languages: Python, JavaScript, ...
-- Frameworks: React, Node.js, ...
+- Languages: Java, Kotlin, C#, JavaScript, PHP ...
+- Frameworks: React, Node.js, React Native, Flutter, Laravel ...
 
 ## 📫 How to reach me
 - Email: htutmyatlinnhml18@email.com
